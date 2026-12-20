@@ -1,0 +1,15 @@
+{
+  ".\\models\\MiniCPM5-15B-A2.5B-APEX-I-NanoPlus-V2.1.gguf": "sha256:fbc6609fc2026ec96285492621eb1a24185ea42d3cc7d75b4525922072ced16e",
+  ".\\build\\bin\\ggml-cuda.dll": "sha256:5ee90810340d729607a565cbef30ec43af1e73f70c78451d17fa41ae47696a8d",
+  ".\\build\\bin\\llama.dll": "sha256:693a8418d6cbd2fd1ef883beeec17ddc7ac612cda902963abea583cc1c794bf2",
+  ".\\_ppl\\moe_gpu\\metric3\\cases.json": "sha256:7c78187dad4b7c2f06d894f9497d220d7071efabe8de87e452d97542156ac287",
+  ".\\_ppl\\moe_gpu\\metric3\\vem-loose.json": "sha256:be3ab2c9626bbc13697122ac3150cfcc98e0eee33b32d9f6200652a6c88c825c",
+  ".\\_ppl\\moe_gpu\\metric3\\vem-peak100.json": "sha256:42b09ed275f036617dcd12cb398a2570e158cddad2ce8c416f48874bcdbab359",
+  ".\\build\\bin\\moe_split.exe": "sha256:8ce544dac5a3eee181833408c9d10162a3b947e33ecf89e8f0a12c2b09ebfc21",
+  ".\\_ppl\\moe_split.py": "sha256:0fddced3bb2d691be445dc0179ecb1887945e95aa7d748861d87c76264e0054b",
+  ".\\_ppl\\moe_split.cu": "sha256:5313ad3ed4ed9915e86b8056c38ec2de51968a98c1dcf573275cab9186109345",
+  ".\\_ppl\\moe_gpu\\metric3\\quality.csv": "sha256:cdf7f561405b28e488af9067c8e95c0abd2a390734f8ae9297069bb91c40e021",
+  ".\\build\\bin\\ggml-base.dll": "sha256:ea748b685dc47b626c9f6aa10f22a11d6c54acd7824796c51d90b82ef04b1113",
+  ".\\_ppl\\moe_gpu\\metric3\\finch\\vem-loose.json": "sha256:23e5f45b767f44339cf85a5622f05ae677e389575c9ed84aa12f14f669af2234",
+  ".\\_ppl\\moe_gpu\\metric3\\finch\\vem-peak100.json": "sha256:ac4f518b707b72124bbcffd954f11572a2ae5b99691cf9add448e4f278b0f2f1"
+}

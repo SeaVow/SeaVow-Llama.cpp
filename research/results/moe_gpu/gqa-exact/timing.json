@@ -1,0 +1,34 @@
+{
+  "warp4": {
+    "ori-ori": 1337.495,
+    "ori-ver": 1493.409,
+    "rat-rat": 1095.697,
+    "rat-ina": 1208.787,
+    "ina-ina": 1335.69,
+    "ina-vem": 1141.385
+  },
+  "gqa": {
+    "ori-ori": 905.461,
+    "ori-ver": 668.507,
+    "rat-rat": 916.377,
+    "rat-ina": 778.943,
+    "ina-ina": 702.891,
+    "ina-vem": 704.605
+  },
+  "gqa2": {
+    "ori-ori": 907.668,
+    "ori-ver": 654.114,
+    "rat-rat": 916.568,
+    "rat-ina": 809.172,
+    "ina-ina": 697.499,
+    "ina-vem": 703.246
+  },
+  "stock": {
+    "ori-ori": 1371.301,
+    "ori-ver": 1513.396,
+    "rat-rat": 1061.246,
+    "rat-ina": 1217.346,
+    "ina-ina": 1348.428,
+    "ina-vem": 1081.823
+  }
+}

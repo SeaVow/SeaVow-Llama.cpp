@@ -1,0 +1,18 @@
+{
+  ".\\_ppl\\moe_split_swap.py": "sha256:04806248dff1ebe7b302521a7fc90186d823025c4190f6c1885811a076a3b501",
+  ".\\_ppl\\moe_metric_keys.py": "sha256:69f601844ea40a0a674c2d05c8077c83ad5902aa711440df2a59fcb20f5bb8e8",
+  ".\\_ppl\\moe_metric.py": "sha256:d2e0ff52303f4d310520b62f8028e82fe662d68f9aa85c919facd03ebc47cab5",
+  ".\\_ppl\\moe_gpu\\split\\swap\\inputs.json": "sha256:60dd54ec53ed0bbb6a410b1ce1e14b3ea3da5c60607a86435609bfbb53470f40",
+  ".\\build\\bin\\llama-server.exe": "sha256:06cc01acf6afec457ed8b98050f68a4b4f7e3045132054149406fc851c219431",
+  ".\\build\\bin\\llama-server-impl.dll": "sha256:350e7b4d406345802d5604dfc8ea7043d09ca287f12dcdf54d26ebf144385212",
+  ".\\build\\bin\\llama-perplexity.exe": "sha256:a9bb770cbc515fe0aa30decb1be3e230ca4f3707966a6cd3cfa9163525316bb3",
+  ".\\_ppl\\moe_gpu\\split\\swap\\vem-loose.json": "sha256:be3ab2c9626bbc13697122ac3150cfcc98e0eee33b32d9f6200652a6c88c825c",
+  ".\\_ppl\\moe_gpu\\split\\swap\\vem-25to8.json": "sha256:6026184d79006de121bd37fbebc5373f0055346fd41a183bcda87108f48b6583",
+  ".\\_ppl\\moe_gpu\\split\\swap\\heron.json": "sha256:81bf1fe7babd35baae63a57959e8e0da1646e1841bc45a6c147fe5da80c7f0b3",
+  ".\\_ppl\\moe_gpu\\v4\\selection.json": "sha256:d6e1701dd0ade8891bec2f2d43941b962c2a6364ce654db59186a826839be92d",
+  ".\\_ppl\\moe_gpu\\metric3\\cases.json": "sha256:7c78187dad4b7c2f06d894f9497d220d7071efabe8de87e452d97542156ac287",
+  ".\\_ppl\\moe_gpu\\metric3\\quality.csv": "sha256:cdf7f561405b28e488af9067c8e95c0abd2a390734f8ae9297069bb91c40e021",
+  ".\\_ppl\\moe_gpu\\metric3\\finch\\vem-loose.json": "sha256:23e5f45b767f44339cf85a5622f05ae677e389575c9ed84aa12f14f669af2234",
+  ".\\_ppl\\moe_gpu\\split\\layers.csv": "sha256:ed3e9219e18bd5ac60d9f08ff5d81202e1d88b66e7a31ea46f882eb47a7d4b79",
+  ".\\_ppl\\moe_gpu\\split\\summary.csv": "sha256:ad569a89e647a361d0e44b85f54a1c695bef652ecd09b43ff13f94a3a9746386"
+}

@@ -1,0 +1,372 @@
+{
+  "schema": "hrs_profile_v2",
+  "architecture": "minicpm5_moe",
+  "model_hash": "sha256:fbc6609fc2026ec96285492621eb1a24185ea42d3cc7d75b4525922072ced16e",
+  "preset": "ap_vem_pro",
+  "encoder": "cuda_cd_v2",
+  "layers": {
+    "0": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "1": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "2": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "3": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "vem",
+      "v_reviewed": true,
+      "v_delta_kld": 0.0015383333333333544
+    },
+    "4": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "vem",
+      "v_reviewed": true,
+      "v_delta_kld": -0.002884666666666665
+    },
+    "5": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "6": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "vem",
+      "v_reviewed": true,
+      "v_delta_kld": 0.00010600000000000424
+    },
+    "7": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "8": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "9": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "10": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "vem",
+      "v_reviewed": true,
+      "v_delta_kld": 0.004918666666666682
+    },
+    "11": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "12": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "13": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "14": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "vem",
+      "v_reviewed": true,
+      "v_delta_kld": 0.00782166666666669
+    },
+    "15": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "16": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "17": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "18": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "19": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "20": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "21": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "22": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "23": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "vem",
+      "v_reviewed": true,
+      "v_delta_kld": 0.001396666666666685
+    },
+    "24": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "25": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "vem",
+      "v_reviewed": true,
+      "v_delta_kld": 0.002491000000000012
+    },
+    "26": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "27": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    }
+  },
+  "budget": {
+    "b_eff_max": 3.388888888888889,
+    "b_per_token_max": 6072
+  },
+  "audit": {
+    "b_per_token_predicted": 6048,
+    "b_eff_predicted": 3.375
+  },
+  "v_rotation": 64,
+  "attention_error": {
+    "query_pct": 25,
+    "gate_pct": 0
+  }
+}

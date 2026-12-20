@@ -1,0 +1,172 @@
+{
+  "schema": "hrs_profile_v2",
+  "preset": "ap_ori_pro",
+  "model_hash": "sha256:15bbbebeada06c5d41cc1768f7fb28b6b23eb4aa513bb31410d1ff7c51274581",
+  "calib_hash": "sha256:1ce35aaeaf33475f71dd045ff7ca3124eb360dafb04373db468acaf0d3d59607",
+  "pool": {
+    "k": [
+      "ori",
+      "kia"
+    ],
+    "v": [
+      "ver",
+      "ori",
+      "kia"
+    ]
+  },
+  "budget": {
+    "b_eff_max": 6.5,
+    "b_per_token_max": 14976
+  },
+  "locks": {
+    "k_ge_v": true,
+    "k_floor": "ori",
+    "v_floor": "ver",
+    "banned": [
+      "bll",
+      "vem_as_k",
+      "fin"
+    ],
+    "span_max": 2
+  },
+  "granularity": {
+    "k": "layer",
+    "v": "layer"
+  },
+  "layers": {
+    "3": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "7": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "11": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "15": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "19": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "23": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "27": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "31": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "35": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    }
+  },
+  "swa_type": "ori",
+  "audit": {
+    "b_per_token_predicted": 14976,
+    "b_eff_predicted": 6.5,
+    "swa_per_token": 44928
+  },
+  "encoder": "cuda_ls_v1",
+  "v_rotation": 64
+}

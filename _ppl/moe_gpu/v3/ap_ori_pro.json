@@ -1,0 +1,353 @@
+{
+  "schema": "hrs_profile_v2",
+  "architecture": "minicpm5_moe",
+  "model_hash": "sha256:fbc6609fc2026ec96285492621eb1a24185ea42d3cc7d75b4525922072ced16e",
+  "preset": "ap_ori_pro",
+  "encoder": "cuda_ls_v1",
+  "layers": {
+    "0": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "1": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "2": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "3": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "4": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "5": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "6": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "7": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "8": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "9": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "10": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "11": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "12": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "13": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "14": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "15": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "16": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "17": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "18": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "19": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ver"
+    },
+    "20": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "21": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "22": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "23": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "24": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "25": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "26": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    },
+    "27": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ori"
+        }
+      ],
+      "v_type": "ori"
+    }
+  },
+  "budget": {
+    "b_eff_max": 6.5,
+    "b_per_token_max": 11648
+  },
+  "audit": {
+    "b_per_token_predicted": 11616,
+    "b_eff_predicted": 6.482142857142857
+  }
+}

@@ -1,0 +1,6 @@
+bits=4 index=32 blocks=65536 differing bytes=0
+bits=4 index=64 blocks=65536 differing bytes=0
+bits=5 index=32 blocks=65536 differing bytes=0
+bits=5 index=64 blocks=65536 differing bytes=0
+bits=6 index=32 blocks=65536 differing bytes=0
+bits=6 index=64 blocks=65536 differing bytes=0

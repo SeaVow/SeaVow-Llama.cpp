@@ -1,0 +1,12 @@
+{
+  ".\\models\\MiniCPM5-15B-A2.5B-APEX-I-NanoPlus-V2.1.gguf": "sha256:fbc6609fc2026ec96285492621eb1a24185ea42d3cc7d75b4525922072ced16e",
+  ".\\_ppl\\corpus.txt": "sha256:1ce35aaeaf33475f71dd045ff7ca3124eb360dafb04373db468acaf0d3d59607",
+  ".\\_ppl\\suite10\\corpus04.txt": "sha256:a4158b237343b360a5b7cbca516c7803cb8d6a79f592671091ff351725458cd6",
+  ".\\_ppl\\suite10\\corpus05.txt": "sha256:bb906b6eb72a4b957ad02d15db80983ac4d254be0536ba68bd8309011a3614d7",
+  ".\\_ppl\\suite10\\corpus06.txt": "sha256:8db5996e1d0bd7cd21f8c62de78d07e5a104378db93137a12c0e4c4cc36ad3da",
+  ".\\build\\bin\\ggml-cuda.dll": "sha256:31160f286271b900bdc62ab66823939df45401988a1ad056a412fbe23b18e6d5",
+  ".\\build\\bin\\llama.dll": "sha256:693a8418d6cbd2fd1ef883beeec17ddc7ac612cda902963abea583cc1c794bf2",
+  ".\\build\\bin\\llama-common.dll": "sha256:320696f99eff1524c03e14d637542c9ebf86d154a3e5592928373f1b408b58b2",
+  ".\\build\\bin\\llama-perplexity-impl.dll": "sha256:8a67a0497deef80277b5cfd95369434d0adcf3fd463865c61471b5116d19dbd7",
+  ".\\_ppl\\moe_lab.py": "sha256:c1bde1bd34cd386bca027983c631c4a8a346ce604fc50895c431aa17a151f51c"
+}

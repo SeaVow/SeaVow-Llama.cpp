@@ -1,0 +1,8 @@
+vendor/wuffs/wuffs-v0.4.c linguist-generated=true -diff
+vendor/miniaudio/miniaudio.h linguist-generated=true
+tests/pre-tokenizer/** linguist-generated=true
+*.sh text eol=lf
+SeaVow-CUDA.cmd text eol=crlf
+profiles/*.json -text
+_ppl/ap_frontier/*.json -text
+_ppl/moe_gpu/**/*.json -text

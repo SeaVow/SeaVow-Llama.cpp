@@ -1,0 +1,48 @@
+[
+  {
+    "name": "ap_ori_pro",
+    "seconds": 4.89,
+    "full": {
+      "layers": 9,
+      "groups": 9,
+      "slots": 512,
+      "payload": 7667712,
+      "allocated": 7667712,
+      "bytes": 14976
+    },
+    "swa": {
+      "layers": 27,
+      "groups": 27,
+      "slots": 512,
+      "payload": 23003136,
+      "allocated": 23003136,
+      "bytes": 44928
+    },
+    "kld": 0.01022,
+    "top": 96.225,
+    "ppl": 26.262761
+  },
+  {
+    "name": "ap_vem_pro",
+    "seconds": 4.719,
+    "full": {
+      "layers": 9,
+      "groups": 9,
+      "slots": 512,
+      "payload": 3997696,
+      "allocated": 3997696,
+      "bytes": 7808
+    },
+    "swa": {
+      "layers": 27,
+      "groups": 27,
+      "slots": 512,
+      "payload": 12386304,
+      "allocated": 12386304,
+      "bytes": 24192
+    },
+    "kld": 0.240358,
+    "top": 81.029,
+    "ppl": 28.075615
+  }
+]

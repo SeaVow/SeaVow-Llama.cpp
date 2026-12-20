@@ -1,0 +1,32 @@
+[
+  {
+    "rep": 0,
+    "tag": "rat",
+    "text": "corpus04",
+    "checksum": "sha256:06085a630f8b0d27682ed91d99b57b98ade86f110db727f407fe52c663641e28",
+    "tokens": 32640,
+    "cached": 0,
+    "pp": 2014.9702909175091,
+    "tg": 29.974222168934716
+  },
+  {
+    "rep": 0,
+    "tag": "rat",
+    "text": "corpus05",
+    "checksum": "sha256:ff4c7ef7f3fb1988fbd84b2641539869cc12d4a612bd363a9e9823982d710d85",
+    "tokens": 32640,
+    "cached": 0,
+    "pp": 2007.0662999671272,
+    "tg": 30.39623949491255
+  },
+  {
+    "rep": 0,
+    "tag": "rat",
+    "text": "corpus06",
+    "checksum": "sha256:b3e90497dbe24582f551da7e60f723cfccc31ff8e1250f4a8ebe0860d7932411",
+    "tokens": 32640,
+    "cached": 0,
+    "pp": 2064.77615239212,
+    "tg": 30.422489874708415
+  }
+]

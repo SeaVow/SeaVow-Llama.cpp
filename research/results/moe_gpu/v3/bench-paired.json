@@ -1,0 +1,290 @@
+[
+  {
+    "mode": "stock",
+    "round": 0,
+    "case": "pp128",
+    "schedule": "stock",
+    "tile": "auto",
+    "samples": [
+      1119.75,
+      1220.55,
+      1266.32
+    ]
+  },
+  {
+    "mode": "stock",
+    "round": 0,
+    "case": "pp256",
+    "schedule": "stock",
+    "tile": "auto",
+    "samples": [
+      1725.21,
+      1811.25,
+      1847.96
+    ]
+  },
+  {
+    "mode": "stock",
+    "round": 0,
+    "case": "pp512",
+    "schedule": "stock",
+    "tile": "auto",
+    "samples": [
+      2343.17,
+      2440.77,
+      2536.49
+    ]
+  },
+  {
+    "mode": "stock",
+    "round": 0,
+    "case": "tg32",
+    "schedule": "stock",
+    "tile": "auto",
+    "samples": [
+      82.182,
+      86.0402,
+      90.3754
+    ]
+  },
+  {
+    "mode": "adaptive",
+    "round": 0,
+    "case": "pp128",
+    "schedule": "adaptive",
+    "tile": "auto",
+    "samples": [
+      1405.44,
+      1459.32,
+      1483.8
+    ]
+  },
+  {
+    "mode": "adaptive",
+    "round": 0,
+    "case": "pp256",
+    "schedule": "adaptive",
+    "tile": "auto",
+    "samples": [
+      1985.91,
+      2062.08,
+      2126.95
+    ]
+  },
+  {
+    "mode": "adaptive",
+    "round": 0,
+    "case": "pp512",
+    "schedule": "adaptive",
+    "tile": "auto",
+    "samples": [
+      2598.15,
+      2710.45,
+      2795.13
+    ]
+  },
+  {
+    "mode": "adaptive",
+    "round": 0,
+    "case": "tg32",
+    "schedule": "adaptive",
+    "tile": "auto",
+    "samples": [
+      92.6427,
+      96.8485,
+      100.436
+    ]
+  },
+  {
+    "mode": "adaptive",
+    "round": 1,
+    "case": "pp128",
+    "schedule": "adaptive",
+    "tile": "auto",
+    "samples": [
+      1406.19,
+      1465.96,
+      1493.82
+    ]
+  },
+  {
+    "mode": "adaptive",
+    "round": 1,
+    "case": "pp256",
+    "schedule": "adaptive",
+    "tile": "auto",
+    "samples": [
+      1975.81,
+      2069.13,
+      2109.38
+    ]
+  },
+  {
+    "mode": "adaptive",
+    "round": 1,
+    "case": "pp512",
+    "schedule": "adaptive",
+    "tile": "auto",
+    "samples": [
+      2624.2,
+      2726.07,
+      2806.88
+    ]
+  },
+  {
+    "mode": "adaptive",
+    "round": 1,
+    "case": "tg32",
+    "schedule": "adaptive",
+    "tile": "auto",
+    "samples": [
+      93.7085,
+      96.3416,
+      100.291
+    ]
+  },
+  {
+    "mode": "stock",
+    "round": 1,
+    "case": "pp128",
+    "schedule": "stock",
+    "tile": "auto",
+    "samples": [
+      1334.75,
+      1389.17,
+      1473.46
+    ]
+  },
+  {
+    "mode": "stock",
+    "round": 1,
+    "case": "pp256",
+    "schedule": "stock",
+    "tile": "auto",
+    "samples": [
+      1973.79,
+      2057.21,
+      2073.75
+    ]
+  },
+  {
+    "mode": "stock",
+    "round": 1,
+    "case": "pp512",
+    "schedule": "stock",
+    "tile": "auto",
+    "samples": [
+      2640.6,
+      2739.71,
+      2803.13
+    ]
+  },
+  {
+    "mode": "stock",
+    "round": 1,
+    "case": "tg32",
+    "schedule": "stock",
+    "tile": "auto",
+    "samples": [
+      91.7051,
+      95.452,
+      99.0515
+    ]
+  },
+  {
+    "mode": "stock",
+    "round": 2,
+    "case": "pp128",
+    "schedule": "stock",
+    "tile": "auto",
+    "samples": [
+      1340.91,
+      1389.6,
+      1405.92
+    ]
+  },
+  {
+    "mode": "stock",
+    "round": 2,
+    "case": "pp256",
+    "schedule": "stock",
+    "tile": "auto",
+    "samples": [
+      2013.26,
+      2023.43,
+      2104.81
+    ]
+  },
+  {
+    "mode": "stock",
+    "round": 2,
+    "case": "pp512",
+    "schedule": "stock",
+    "tile": "auto",
+    "samples": [
+      2642.8,
+      2751.93,
+      2829.45
+    ]
+  },
+  {
+    "mode": "stock",
+    "round": 2,
+    "case": "tg32",
+    "schedule": "stock",
+    "tile": "auto",
+    "samples": [
+      92.401,
+      97.418,
+      100.972
+    ]
+  },
+  {
+    "mode": "adaptive",
+    "round": 2,
+    "case": "pp128",
+    "schedule": "adaptive",
+    "tile": "auto",
+    "samples": [
+      1397.11,
+      1457.99,
+      1533.65
+    ]
+  },
+  {
+    "mode": "adaptive",
+    "round": 2,
+    "case": "pp256",
+    "schedule": "adaptive",
+    "tile": "auto",
+    "samples": [
+      1937.11,
+      2045.08,
+      2095.16
+    ]
+  },
+  {
+    "mode": "adaptive",
+    "round": 2,
+    "case": "pp512",
+    "schedule": "adaptive",
+    "tile": "auto",
+    "samples": [
+      2637.53,
+      2740.4,
+      2817.52
+    ]
+  },
+  {
+    "mode": "adaptive",
+    "round": 2,
+    "case": "tg32",
+    "schedule": "adaptive",
+    "tile": "auto",
+    "samples": [
+      90.9056,
+      95.8809,
+      99.6014
+    ]
+  }
+]

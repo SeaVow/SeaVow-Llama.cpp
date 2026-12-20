@@ -1,0 +1,12 @@
+ori-old AP_AUDIT cache=full layers=28 groups=28 slots=512 payload=5947392 allocated=5961728 encoder=cuda_ls_v1 query_pct=0 gate_pct=0 key_mse_slack_pct=-1
+ori-q25-v128 AP_AUDIT cache=full layers=28 groups=28 slots=512 payload=5947392 allocated=5961728 encoder=cuda_ls_v1 query_pct=25 gate_pct=0 key_mse_slack_pct=-1
+rat-old AP_AUDIT cache=full layers=28 groups=28 slots=512 payload=4112384 allocated=4126592 encoder=cuda_ls_v1 query_pct=25 gate_pct=0 key_mse_slack_pct=-1
+rat-l4 AP_AUDIT cache=full layers=28 groups=28 slots=512 payload=4112384 allocated=4126592 encoder=cuda_ls_v1 query_pct=25 gate_pct=0 key_mse_slack_pct=-1
+vem-old AP_AUDIT cache=full layers=28 groups=28 slots=512 payload=3096576 allocated=3103744 encoder=cuda_cd_v2 query_pct=25 gate_pct=0 key_mse_slack_pct=15
+vem-l16 AP_AUDIT cache=full layers=28 groups=28 slots=512 payload=3096576 allocated=3103744 encoder=cuda_cd_v2 query_pct=25 gate_pct=0 key_mse_slack_pct=15
+vem-l16 AP_AUDIT cache=full layers=28 groups=28 slots=512 payload=3096576 allocated=3103744 encoder=cuda_cd_v2 query_pct=25 gate_pct=0 key_mse_slack_pct=15
+vem-old AP_AUDIT cache=full layers=28 groups=28 slots=512 payload=3096576 allocated=3103744 encoder=cuda_cd_v2 query_pct=25 gate_pct=0 key_mse_slack_pct=15
+rat-l4 AP_AUDIT cache=full layers=28 groups=28 slots=512 payload=4112384 allocated=4126592 encoder=cuda_ls_v1 query_pct=25 gate_pct=0 key_mse_slack_pct=-1
+rat-old AP_AUDIT cache=full layers=28 groups=28 slots=512 payload=4112384 allocated=4126592 encoder=cuda_ls_v1 query_pct=25 gate_pct=0 key_mse_slack_pct=-1
+ori-q25-v128 AP_AUDIT cache=full layers=28 groups=28 slots=512 payload=5947392 allocated=5961728 encoder=cuda_ls_v1 query_pct=25 gate_pct=0 key_mse_slack_pct=-1
+ori-old AP_AUDIT cache=full layers=28 groups=28 slots=512 payload=5947392 allocated=5961728 encoder=cuda_ls_v1 query_pct=0 gate_pct=0 key_mse_slack_pct=-1

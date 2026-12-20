@@ -1,0 +1,74 @@
+[
+  {
+    "name": "ap_ori_pro",
+    "profile": "sha256:a9b5aaeec128e9db0299adbd028ab74658bb2abd40962a7b2b2ed1dfa776cb0f",
+    "seconds": 4.344,
+    "full": {
+      "layers": 9,
+      "groups": 9,
+      "slots": 512,
+      "payload": 7667712,
+      "allocated": 7667712,
+      "bytes": 14976
+    },
+    "swa": {
+      "layers": 27,
+      "groups": 27,
+      "slots": 512,
+      "payload": 23003136,
+      "allocated": 23003136,
+      "bytes": 44928
+    },
+    "kld": 0.01022,
+    "top": 96.225,
+    "ppl": 26.262761
+  },
+  {
+    "name": "ap_rat_pro",
+    "profile": "sha256:92f718446123bfb8f77136a9f1dd301de060c960b6331d1b8ca14241fc2e95dc",
+    "seconds": 4.234,
+    "full": {
+      "layers": 9,
+      "groups": 9,
+      "slots": 512,
+      "payload": 5308416,
+      "allocated": 5308416,
+      "bytes": 10368
+    },
+    "swa": {
+      "layers": 27,
+      "groups": 27,
+      "slots": 512,
+      "payload": 15925248,
+      "allocated": 15925248,
+      "bytes": 31104
+    },
+    "kld": 0.055771,
+    "top": 89.902,
+    "ppl": 25.218524
+  },
+  {
+    "name": "ap_vem_pro",
+    "profile": "sha256:ec62242eaa716588fa3d65c477c8fad280aa8eb33cc539fa1a23bc1abf21a3c1",
+    "seconds": 4.156,
+    "full": {
+      "layers": 9,
+      "groups": 9,
+      "slots": 512,
+      "payload": 3997696,
+      "allocated": 3997696,
+      "bytes": 7808
+    },
+    "swa": {
+      "layers": 27,
+      "groups": 27,
+      "slots": 512,
+      "payload": 12386304,
+      "allocated": 12386304,
+      "bytes": 24192
+    },
+    "kld": 0.240358,
+    "top": 81.029,
+    "ppl": 28.075615
+  }
+]

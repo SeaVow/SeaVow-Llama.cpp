@@ -1,0 +1,98 @@
+{
+  "verified": true,
+  "rows": [
+    {
+      "slot": 0,
+      "bytes": 17960536,
+      "sha_before": "sha256:9279c86a17602d5ef03162be2070ed6971796417b63793e410380d5e42f7022f",
+      "sha_after": "sha256:9279c86a17602d5ef03162be2070ed6971796417b63793e410380d5e42f7022f",
+      "cold": {
+        "tokens": 1513,
+        "cached": 0,
+        "pp": 1990.4725694988035,
+        "tg": 91.83987865285711
+      },
+      "memory": {
+        "tokens": 1,
+        "cached": 1512,
+        "pp": 48.27885868778062,
+        "tg": 97.0162799576884
+      },
+      "disk": {
+        "tokens": 1,
+        "cached": 1512,
+        "pp": 51.19017148707448,
+        "tg": 96.3774514071108
+      },
+      "other": {
+        "tokens": 1835,
+        "cached": 0,
+        "pp": 2247.5983768297715,
+        "tg": 84.1265262955485
+      },
+      "first_difference": null
+    },
+    {
+      "slot": 1,
+      "bytes": 21706040,
+      "sha_before": "sha256:a0c83f8b7d403fc43facfc2acf38aed4d0bc0d3b3c75bedaa464a5dcda9c2054",
+      "sha_after": "sha256:a0c83f8b7d403fc43facfc2acf38aed4d0bc0d3b3c75bedaa464a5dcda9c2054",
+      "cold": {
+        "tokens": 1835,
+        "cached": 0,
+        "pp": 3149.9496179720504,
+        "tg": 92.49893327843074
+      },
+      "memory": {
+        "tokens": 1,
+        "cached": 1834,
+        "pp": 91.65062780680049,
+        "tg": 95.78070544034406
+      },
+      "disk": {
+        "tokens": 1,
+        "cached": 1834,
+        "pp": 43.950248318903,
+        "tg": 94.2151874882231
+      },
+      "other": {
+        "tokens": 2030,
+        "cached": 0,
+        "pp": 3257.5589810740635,
+        "tg": 83.40382942725398
+      },
+      "first_difference": null
+    },
+    {
+      "slot": 0,
+      "bytes": 23974280,
+      "sha_before": "sha256:714217aa85b2efec1eb55888a2cbef263a9a44066fc4c3eff4812bcf6949a4c7",
+      "sha_after": "sha256:714217aa85b2efec1eb55888a2cbef263a9a44066fc4c3eff4812bcf6949a4c7",
+      "cold": {
+        "tokens": 2030,
+        "cached": 0,
+        "pp": 3262.836771366759,
+        "tg": 88.81096442977632
+      },
+      "memory": {
+        "tokens": 1,
+        "cached": 2029,
+        "pp": 46.3284688441047,
+        "tg": 92.109759177549
+      },
+      "disk": {
+        "tokens": 1,
+        "cached": 2029,
+        "pp": 43.429167028576394,
+        "tg": 88.61928298424007
+      },
+      "other": {
+        "tokens": 1513,
+        "cached": 0,
+        "pp": 3261.2748933565267,
+        "tg": 86.79371613495184
+      },
+      "first_difference": null
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  ".\\_ppl\\moe_family_time.py": "sha256:457ce634d35905651b31b18e41de36c6d92bea977b76d89777904b7508932282",
+  ".\\ggml\\src\\ggml-cuda\\set-rows.cu": "sha256:5a18e7ada38a02eed5f09f775c990556397065426bb43cd6c4bce4aab3d95f74",
+  ".\\build\\bin\\llama-perplexity.exe": "sha256:a9bb770cbc515fe0aa30decb1be3e230ca4f3707966a6cd3cfa9163525316bb3",
+  ".\\build\\bin\\ggml-cuda.dll": "sha256:31160f286271b900bdc62ab66823939df45401988a1ad056a412fbe23b18e6d5",
+  ".\\build\\bin\\llama.dll": "sha256:693a8418d6cbd2fd1ef883beeec17ddc7ac612cda902963abea583cc1c794bf2",
+  ".\\_ppl\\suite10\\corpus04.txt": "sha256:a4158b237343b360a5b7cbca516c7803cb8d6a79f592671091ff351725458cd6",
+  ".\\_ppl\\moe_gpu\\v3\\ap_ori_pro.json": "sha256:1911328a45973cc0335020c95ade54cb6b883c583ba41a20725ca0cc0cc0f7da",
+  ".\\_ppl\\moe_gpu\\metric2\\rat-q.json": "sha256:399b671ff520a3d09a9b8270a2f5d80409e132589ebba08e686e80192cd4ce57",
+  ".\\_ppl\\moe_gpu\\metric3\\vem-loose.json": "sha256:be3ab2c9626bbc13697122ac3150cfcc98e0eee33b32d9f6200652a6c88c825c"
+}

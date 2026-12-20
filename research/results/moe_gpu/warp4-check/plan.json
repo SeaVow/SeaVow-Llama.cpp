@@ -1,0 +1,16 @@
+{
+  ".\\_ppl\\moe_warp_verify.py": "sha256:57519395028652b6afd59340ca1925cf5039719adbd3c3983a47757b2ecf3a29",
+  ".\\_ppl\\moe_ap_bytes.cpp": "sha256:7605b061206281632a3c881e9f32a137ac0f56b64b0675a7e1e039ad2cd595b7",
+  ".\\_ppl\\moe_decode_check.cu": "sha256:6b060110a856a13215d82aa692e5e4aa3d369db9f578db6729bb30b5f59a91d4",
+  ".\\ggml\\src\\ggml-cuda\\set-rows.cu": "sha256:9f9b3ea772de22f4e4a06511268aafeb62fc1f49ac153a0adf2aaf413f7098de",
+  ".\\ggml\\src\\ggml-cuda\\hrs-decode.cuh": "sha256:c02fc4c5978e879c8af6a73d49298b52bc0fe12770b8ba368bacfd99862ff215",
+  ".\\tools\\perplexity\\perplexity.cpp": "sha256:e2faa28bd76afd1759187472c8a98c192613dec983183a09a65ba8c9c260e09a",
+  ".\\_ppl\\moe_gpu\\warp4-check\\inputs.json": "sha256:b2c1f8d2c1648ca9c9fabbe4a3ef7757081f01e2da458b841051698b338a7747",
+  ".\\build\\bin\\llama-perplexity.exe": "sha256:83fa71dd27009c2a9eb127c97925eb84f97f21e3206f41f5408176c6efb364ee",
+  ".\\_ppl\\moe_gpu\\family2\\ori-prev.json": "sha256:69b6f4e884863efb159e541ebadb9445c89c31f57b5efd3865752375f6cc7034",
+  ".\\_ppl\\moe_gpu\\family3\\rat-s10.json": "sha256:3a02e20027264a08ac254dc8135d9e87a504033b92ecb6ccad26160ceea06745",
+  ".\\_ppl\\moe_gpu\\family2\\vem-prev.json": "sha256:be3ab2c9626bbc13697122ac3150cfcc98e0eee33b32d9f6200652a6c88c825c",
+  ".\\_ppl\\moe_gpu\\family3\\quality.csv": "sha256:7dc655c3b1ba738cc62cc228e4a8ac1e5ee3111c421e08a8de0b9b4aa2a66044",
+  ".\\_ppl\\moe_gpu\\family3\\spark.json": "sha256:dac134141d1fd629615e0dc7fe46557781c2ddb61e9fbd3d7c9aa0d174835376",
+  ".\\_ppl\\moe_gpu\\ap-decode\\warp4\\plan.json": "sha256:9e2a28557e13ea23f1c988a750b113ca25b12f712faef32e7c0d8b0607ee0e31"
+}

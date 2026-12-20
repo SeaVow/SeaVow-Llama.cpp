@@ -1,0 +1,63 @@
+import io, sys
+
+NL = chr(10)
+B = r'.'
+
+raw = io.open(B + r'\src\llama-kv-cache.cpp', 'rb').read().decode('utf-8')
+src = raw.replace('\r\n', '\n')
+
+# per-layer type selection for the AP-*-Pro layer ladder
+old = '''        } else {
+            k = has_k ? ggml_new_tensor_3d(ctx, type_k, n_embd_k_gqa, kv_size, n_stream) : nullptr;
+            v = has_v ? ggml_new_tensor_3d(ctx, type_v, n_embd_v_gqa, kv_size, n_stream) : nullptr;
+        }'''
+assert old in src, 'anchor'
+
+new = '''        } else {
+            // [TAG_HERRSCHER_KV] AP-*-Pro: per-layer type from the preset ladder
+            // (layer depth x K/V role). OFF => the global -ctk/-ctv type.
+            ggml_type tk = type_k;
+            ggml_type tv = type_v;
+            if (ap_policy.enabled && ap_policy.layers.size() > il) {
+                const llama_ap_layer_spec & spec = ap_policy.layers[il];
+                if (spec.n_groups == 1) {
+                    if (has_k && spec.groups[0].type_k) tk = (ggml_type) spec.groups[0].type_k;
+                    if (has_v && spec.groups[0].type_v) tv = (ggml_type) spec.groups[0].type_v;
+                } else if (spec.n_groups > 1) {
+                    // grouped layer without per-head tensors: use the first group (highest)
+                    if (has_k && spec.groups[0].type_k) tk = (ggml_type) spec.groups[0].type_k;
+                    if (has_v && spec.groups[0].type_v) tv = (ggml_type) spec.groups[0].type_v;
+                }
+                if (tk != type_k || tv != type_v) {
+                    if (has_k && ggml_is_type_hrs(tk) &&
+                        (!hrs_head_size_ok(hparams.n_embd_head_k(il)) || n_embd_k_gqa % 32 != 0)) {
+                        throw std::runtime_error("AP-*-Pro: key head size must be a multiple of 32");
+                    }
+                    if (has_v && ggml_is_type_hrs(tv) &&
+                        (!hrs_head_size_ok(hparams.n_embd_head_v(il)) || n_embd_v_gqa % 32 != 0)) {
+                        throw std::runtime_error("AP-*-Pro: value head size must be a multiple of 32");
+                    }
+                    if (has_k && has_v && ggml_is_type_hrs(tk) && ggml_is_type_hrs(tv) &&
+                            hparams.n_embd_head_k(il) != hparams.n_embd_head_v(il)) {
+                        throw std::runtime_error("AP-*-Pro: K and V head sizes must match");
+                    }
+                }
+            }
+            k = has_k ? ggml_new_tensor_3d(ctx, tk, n_embd_k_gqa, kv_size, n_stream) : nullptr;
+            v = has_v ? ggml_new_tensor_3d(ctx, tv, n_embd_v_gqa, kv_size, n_stream) : nullptr;
+        }'''
+src = src.replace(old, new, 1)
+
+# log the per-layer type
+old2 = '''        const bool ap_layer = !k_groups.empty() || !v_groups.empty();'''
+assert old2 in src
+new2 = '''        if (ap_policy.enabled && (k || v)) {
+            LLAMA_LOG_INFO("%s: AP layer %3d: K=%s V=%s (global K=%s V=%s)\\n", __func__, (int) il,
+                    k ? ggml_type_name(k->type) : "-", v ? ggml_type_name(v->type) : "-",
+                    ggml_type_name(type_k), ggml_type_name(type_v));
+        }
+
+''' + old2
+src = src.replace(old2, new2, 1)
+io.open(B + r'\src\llama-kv-cache.cpp', 'wb').write(src.replace('\n', '\r\n').encode('utf-8'))
+print('per-layer type ladder wired')

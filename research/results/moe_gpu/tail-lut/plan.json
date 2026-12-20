@@ -1,0 +1,37 @@
+{
+  "start": 32256,
+  "total": 32640,
+  "files": {
+    ".\\_ppl\\moe_tail.py": "sha256:aa60447d59252cd6094d0ce6ba14023b6451732fbe6754d2b6bd823348c444cf",
+    ".\\build\\bin\\moe_tail.exe": "sha256:4eb4f4f1588a3ddab50b9e048b673360b0172bb8dc830684879733db68a498c0",
+    ".\\_ppl\\moe_tail.cu": "sha256:e185b9fc9de2179f922949537a40d28e5e105854f0d1d28f2ed6d75c621eb6be",
+    ".\\models\\MiniCPM5-15B-A2.5B-APEX-I-NanoPlus-V2.1.gguf": "sha256:fbc6609fc2026ec96285492621eb1a24185ea42d3cc7d75b4525922072ced16e",
+    "SeaVowLLama-b16dccc-warp4-win64-sm120a-preview\\profiles\\minicpm5-ori.json": "sha256:69b6f4e884863efb159e541ebadb9445c89c31f57b5efd3865752375f6cc7034",
+    "SeaVowLLama-b16dccc-warp4-win64-sm120a-preview\\profiles\\minicpm5-rat.json": "sha256:3a02e20027264a08ac254dc8135d9e87a504033b92ecb6ccad26160ceea06745",
+    "SeaVowLLama-b16dccc-warp4-win64-sm120a-preview\\profiles\\minicpm5-vem.json": "sha256:be3ab2c9626bbc13697122ac3150cfcc98e0eee33b32d9f6200652a6c88c825c",
+    ".\\ggml\\src\\ggml-cuda\\fattn-hrs-gqa.cuh": "sha256:f79c977ea7fe9692f48bba7d81b5b9999a4e9a2ea9557f5c2e9d2540bf5e5766",
+    ".\\ggml\\src\\ggml-cuda\\fattn.cu": "sha256:e67b825f08182ecf8236a4d02c214e3f1954878aec3e606340941fe975a978da",
+    ".\\build\\bin\\ggml.dll": "sha256:f032c7a347c072d0f2e3a4f7c755de4dcd8c050f46b34abdf9269a0819373659",
+    ".\\build\\bin\\ggml-base.dll": "sha256:ea748b685dc47b626c9f6aa10f22a11d6c54acd7824796c51d90b82ef04b1113",
+    ".\\build\\bin\\ggml-cuda.dll": "sha256:0cc872e2bbcc619edd06cef26ea751268e592c5e7fee9be85cd7e893c4684275",
+    ".\\build\\bin\\llama.dll": "sha256:459dd89406715d0a20e3b9d26f3130f64772de4166760b68245f2cc39f931fb1",
+    ".\\build\\bin\\ggml-cpu.dll": "sha256:44e3f3523c22a081a1d70238a10493073ff84c581f6d5dc12f1206988e835d08",
+    ".\\_ppl\\moe_preview.py": "sha256:e4d011552fd9924f2a355e25be3c9d91441bb1c97703201ca2ae3382d2c52c37",
+    ".\\_ppl\\moe_preview_resume.py": "sha256:09dc2490ac910959a6d300a5b8953f6ffa75c358476a4cdbb4b94f0133f95811",
+    ".\\_ppl\\moe_preview_check.py": "sha256:680662191309d18b4874c81856bf95247bd33438097d3465efee77b14c836035",
+    ".\\_ppl\\moe_family2.py": "sha256:90272663b868f4bb6a84ffb6ea6eade4b51913d6039a4a49c87c322a4e49d231",
+    ".\\_ppl\\moe_family_time.py": "sha256:457ce634d35905651b31b18e41de36c6d92bea977b76d89777904b7508932282",
+    ".\\_ppl\\moe_lab.py": "sha256:c1bde1bd34cd386bca027983c631c4a8a346ce604fc50895c431aa17a151f51c",
+    ".\\_ppl\\moe_gpu\\preview\\ctx32768\\corpus04-ids.json": "sha256:06085a630f8b0d27682ed91d99b57b98ade86f110db727f407fe52c663641e28",
+    ".\\_ppl\\moe_gpu\\tail-lut\\corpus04.ids": "sha256:32330422f3054287f54040386b7f32f10af1a59d93a2829cda51dfa3e2cb69a9",
+    ".\\_ppl\\moe_gpu\\preview\\ctx32768\\corpus05-ids.json": "sha256:ff4c7ef7f3fb1988fbd84b2641539869cc12d4a612bd363a9e9823982d710d85",
+    ".\\_ppl\\moe_gpu\\tail-lut\\corpus05.ids": "sha256:7f1bc6c6e7569e6d3ae448b9fa76256425a62084b27ae41eb929f2055cd375e9",
+    ".\\_ppl\\moe_gpu\\preview\\ctx32768\\corpus06-ids.json": "sha256:b3e90497dbe24582f551da7e60f723cfccc31ff8e1250f4a8ebe0860d7932411",
+    ".\\_ppl\\moe_gpu\\tail-lut\\corpus06.ids": "sha256:d3b9b9c3a51bddb407ad1e1d650d2252b8ef99e82554b52d85592ccfdf206708"
+  },
+  "inputs": {
+    "corpus04": "sha256:06085a630f8b0d27682ed91d99b57b98ade86f110db727f407fe52c663641e28",
+    "corpus05": "sha256:ff4c7ef7f3fb1988fbd84b2641539869cc12d4a612bd363a9e9823982d710d85",
+    "corpus06": "sha256:b3e90497dbe24582f551da7e60f723cfccc31ff8e1250f4a8ebe0860d7932411"
+  }
+}

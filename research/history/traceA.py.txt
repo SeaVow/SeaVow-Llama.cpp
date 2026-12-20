@@ -1,0 +1,13 @@
+import io
+
+NL = chr(10)
+p = r'.\src\llama-graph.cpp'
+raw = io.open(p, 'rb').read().decode('utf-8')
+src = raw.replace('\r\n', '\n')
+marker = '    // these nodes are added to the graph together so that they are not reordered'
+n = src.count(marker)
+print('build_attn markers:', n)
+probe = '    if (getenv("AP_TRACEA")) { fprintf(stderr, "[BA2] entered\\n"); fflush(stderr); }' + NL + marker
+src = src.replace(marker, probe)
+io.open(p, 'wb').write(src.replace('\n', '\r\n').encode('utf-8'))
+print('all build_attn traced')

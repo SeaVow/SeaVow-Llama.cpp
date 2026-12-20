@@ -1,0 +1,106 @@
+import io, sys
+
+NL = chr(10)
+B = r'.'
+p = B + r'\src\llama-graph.cpp'
+raw = io.open(p, 'rb').read().decode('utf-8')
+src = raw.replace('\r\n', '\n')
+
+anchor = '''    if (cparams.training) {
+        GGML_ASSERT(mctx_cur->get_n_kv() == n_tokens);
+
+        k = k_cur;
+        v = v_cur;
+    } else {
+        {
+            const auto & k_idxs = inp->get_k_idxs();
+            const auto & v_idxs = inp->get_v_idxs();
+
+            ggml_build_forward_expand(gf, mctx_cur->cpy_k(ctx0, k_cur, k_idxs, il));
+            ggml_build_forward_expand(gf, mctx_cur->cpy_v(ctx0, v_cur, v_idxs, il));
+        }
+
+        k = mctx_cur->get_k(ctx0, il);
+        v = mctx_cur->get_v(ctx0, il);
+    }'''
+assert anchor in src, 'anchor'
+
+new = '''    const int n_ap_groups = cparams.training ? 1 : mctx_cur->ap_n_groups(il);
+
+    if (cparams.training) {
+        GGML_ASSERT(mctx_cur->get_n_kv() == n_tokens);
+
+        k = k_cur;
+        v = v_cur;
+    } else if (n_ap_groups > 1) {
+        // [TAG_HERRSCHER_KV] AP-*-Pro head-grouped attention.
+        // Heads stay in their original order (no permutation), so each group covers a
+        // contiguous head range and the concatenated outputs feed W_O unchanged.
+        const int64_t hd_k      = hparams.n_embd_head_k(il);
+        const int64_t hd_v      = hparams.n_embd_head_v(il);
+        const int64_t n_head_q  = q->ne[1];
+        const int64_t n_head_kv = hparams.n_head_kv(il);
+        const int64_t r         = n_head_q / n_head_kv; // GQA ratio
+
+        const auto & k_idxs = inp->get_k_idxs();
+        const auto & v_idxs = inp->get_v_idxs();
+
+        ggml_tensor * outs = nullptr;
+        int64_t h0 = 0;
+        for (int g = 0; g < n_ap_groups; ++g) {
+            const int64_t hg = mctx_cur->ap_group_heads(il, g);
+            if (hg <= 0) {
+                continue;
+            }
+
+            // slice this group's rows out of K_cur / V_cur (heads are contiguous in dim 1)
+            ggml_tensor * kg2d = ggml_view_2d(ctx0, k_cur, hd_k*hg, n_tokens, k_cur->nb[2], h0*hd_k*k_cur->nb[1]);
+            ggml_tensor * vg2d = ggml_view_2d(ctx0, v_cur, hd_v*hg, n_tokens, v_cur->nb[2], h0*hd_v*v_cur->nb[1]);
+
+            ggml_build_forward_expand(gf, mctx_cur->ap_set_rows_k(ctx0, kg2d, k_idxs, il, g));
+            ggml_build_forward_expand(gf, mctx_cur->ap_set_rows_v(ctx0, vg2d, v_idxs, il, g));
+
+            ggml_tensor * kview = mctx_cur->ap_group_k_view(ctx0, il, g);
+            ggml_tensor * vview = mctx_cur->ap_group_v_view(ctx0, il, g);
+
+            // the matching query heads: r per KV head
+            ggml_tensor * qg = ggml_view_3d(ctx0, q, hd_k, hg*r, n_tokens, q->nb[1], h0*r*q->nb[1], q->nb[2]);
+
+            ggml_tensor * out_g = build_attn_mha(qg, kview, vview, kq_mask, kv_rows, kq_b, nullptr, sinks, v_mla, 0,
+                    kq_scale, il, mctx_cur->get_k_scale(il), mctx_cur->get_v_scale(il));
+
+            outs = outs ? ggml_concat(ctx0, outs, out_g, 1) : out_g;
+            h0 += hg;
+        }
+
+        cur = outs;
+
+        if (inp->self_v_rot[il]) {
+            cur = llama_mul_mat_hadamard(ctx0, cur, inp->self_v_rot[il]);
+        }
+
+        if (wo) {
+            cur = build_lora_mm(wo, cur);
+        }
+
+        if (wo_b) {
+            cur = ggml_add(ctx0, cur, wo_b);
+        }
+
+        return cur;
+    } else {
+        {
+            const auto & k_idxs = inp->get_k_idxs();
+            const auto & v_idxs = inp->get_v_idxs();
+
+            ggml_build_forward_expand(gf, mctx_cur->cpy_k(ctx0, k_cur, k_idxs, il));
+            ggml_build_forward_expand(gf, mctx_cur->cpy_v(ctx0, v_cur, v_idxs, il));
+        }
+
+        k = mctx_cur->get_k(ctx0, il);
+        v = mctx_cur->get_v(ctx0, il);
+    }'''
+
+src = src.replace(anchor, new, 1)
+io.open(p, 'wb').write(src.replace('\n', '\r\n').encode('utf-8'))
+print('graph: AP group branch wired')

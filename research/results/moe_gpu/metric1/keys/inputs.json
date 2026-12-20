@@ -1,0 +1,8 @@
+{
+  ".\\build\\bin\\llama-server.exe": "sha256:06cc01acf6afec457ed8b98050f68a4b4f7e3045132054149406fc851c219431",
+  ".\\build\\bin\\llama-server-impl.dll": "sha256:350e7b4d406345802d5604dfc8ea7043d09ca287f12dcdf54d26ebf144385212",
+  ".\\_ppl\\moe_gpu\\metric1\\selection.json": "sha256:978e7b1ba90055667c0e316d2e47068d0db64922222e669ba68ff9fcfe713084",
+  ".\\_ppl\\moe_gpu\\metric1\\inputs.json": "sha256:948d2530b84f02e8735c420a78d2c10bd09af4e539fec85ec4d145bcd7678673",
+  ".\\_ppl\\moe_gpu\\metric1\\keys\\cases.json": "sha256:2767f6a1f2fa2fab9f38fceec454dcee420905655a72784fdd7e74311ab5b2c9",
+  ".\\_ppl\\moe_metric_keys.py": "sha256:69f601844ea40a0a674c2d05c8077c83ad5902aa711440df2a59fcb20f5bb8e8"
+}

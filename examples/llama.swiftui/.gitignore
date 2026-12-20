@@ -1,0 +1,5 @@
+xcuserdata
+xcshareddata
+!llama.swiftui.xcodeproj/project.xcworkspace/xcshareddata/
+llama.swiftui.xcodeproj/project.xcworkspace/xcshareddata/*
+!llama.swiftui.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist

@@ -1,0 +1,9 @@
+{
+  ".\\_ppl\\suite10\\corpus07.txt": "sha256:d85f753c856aecd02c16b6302bae264ba2b56326b2d18648e121f7bc5ef427cb",
+  ".\\_ppl\\suite10\\corpus08.txt": "sha256:3136032bdd014e9a7ace3ffaaea7bc815232a6487822348bfd29cb98ef7880cb",
+  ".\\_ppl\\suite10\\corpus09.txt": "sha256:43c65860139c9c3a37608e2af72faed6538237c89dff58a52581558601902834",
+  ".\\_ppl\\moe_gpu\\v3\\inputs.json": "sha256:04f142021d9a038d04bb4ceb4c88832d894472c538f0edb56e46fc9272cd9d38",
+  ".\\_ppl\\moe_gpu\\v3\\profiles.json": "sha256:5862eed5044c31b1456e0047b7e247c7886468e627af466d1b12964c534254de",
+  ".\\_ppl\\moe_rebalance.py": "sha256:c746e4658ebecd68a7f73983df1bb6d91632d77870a5d5590efbfe58b0262299",
+  ".\\build\\bin\\llama-perplexity.exe": "sha256:a9bb770cbc515fe0aa30decb1be3e230ca4f3707966a6cd3cfa9163525316bb3"
+}

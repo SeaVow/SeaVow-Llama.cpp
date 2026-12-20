@@ -1,0 +1,12 @@
+import io
+
+NL = chr(10)
+p = r'.\src\llama-graph.cpp'
+raw = io.open(p, 'rb').read().decode('utf-8')
+src = raw.replace('\r\n', '\n')
+old = '    const int n_ap_groups = cparams.training ? 1 : mctx_cur->ap_n_groups(il);'
+assert old in src, 'anchor'
+new = old + NL + '    if (getenv("AP_TRACE9")) { fprintf(stderr, "[BA] il=%d n_ap_groups=%d\\n", (int) il, n_ap_groups); fflush(stderr); }'
+src = src.replace(old, new, 1)
+io.open(p, 'wb').write(src.replace('\n', '\r\n').encode('utf-8'))
+print('build_attn entry trace')

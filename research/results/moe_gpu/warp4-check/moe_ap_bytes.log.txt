@@ -1,0 +1,5 @@
+ori: 16 configurations, 12288 blocks identical
+ver: 16 configurations, 12288 blocks identical
+rat: 16 configurations, 12288 blocks identical
+ina: 16 configurations, 12288 blocks identical
+vem: 16 configurations, 12288 blocks identical

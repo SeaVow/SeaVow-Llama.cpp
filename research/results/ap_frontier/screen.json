@@ -1,0 +1,284 @@
+{
+  "ori": {
+    "winner": "ls",
+    "sha": "sha256:dd5e4b23b044fd39e5498610ec2482bc045b194d7cae383522cd6c361f148f0e",
+    "options": {
+      "ls": {
+        "seconds": 5.328,
+        "full": {
+          "layers": 9,
+          "groups": 9,
+          "slots": 512,
+          "payload": 7667712,
+          "allocated": 7667712,
+          "bytes": 14976
+        },
+        "swa": {
+          "layers": 27,
+          "groups": 27,
+          "slots": 512,
+          "payload": 23003136,
+          "allocated": 23003136,
+          "bytes": 44928
+        },
+        "kld": 0.0056,
+        "top": 97.157,
+        "ppl": 16.362756
+      },
+      "cd": {
+        "seconds": 5.0,
+        "full": {
+          "layers": 9,
+          "groups": 9,
+          "slots": 512,
+          "payload": 7667712,
+          "allocated": 7667712,
+          "bytes": 14976
+        },
+        "swa": {
+          "layers": 27,
+          "groups": 27,
+          "slots": 512,
+          "payload": 23003136,
+          "allocated": 23003136,
+          "bytes": 44928
+        },
+        "kld": 0.010307,
+        "top": 97.402,
+        "ppl": 16.237358
+      },
+      "mix": {
+        "seconds": 5.047,
+        "full": {
+          "layers": 9,
+          "groups": 9,
+          "slots": 512,
+          "payload": 7667712,
+          "allocated": 7667712,
+          "bytes": 14976
+        },
+        "swa": {
+          "layers": 27,
+          "groups": 27,
+          "slots": 512,
+          "payload": 23003136,
+          "allocated": 23003136,
+          "bytes": 44928
+        },
+        "kld": 0.006149,
+        "top": 97.157,
+        "ppl": 16.410652
+      },
+      "rot": {
+        "seconds": 5.86,
+        "full": {
+          "layers": 9,
+          "groups": 9,
+          "slots": 512,
+          "payload": 7667712,
+          "allocated": 7667712,
+          "bytes": 14976
+        },
+        "swa": {
+          "layers": 27,
+          "groups": 27,
+          "slots": 512,
+          "payload": 23003136,
+          "allocated": 23003136,
+          "bytes": 44928
+        },
+        "kld": 0.005935,
+        "top": 96.667,
+        "ppl": 16.258091
+      }
+    }
+  },
+  "rat": {
+    "winner": "mix",
+    "sha": "sha256:6f4791a5657bc64cda4ba7a2c6c3c22c2f24042b06945d771c0792a74d46fd90",
+    "options": {
+      "ls": {
+        "seconds": 4.781,
+        "full": {
+          "layers": 9,
+          "groups": 9,
+          "slots": 512,
+          "payload": 5308416,
+          "allocated": 5308416,
+          "bytes": 10368
+        },
+        "swa": {
+          "layers": 27,
+          "groups": 27,
+          "slots": 512,
+          "payload": 15925248,
+          "allocated": 15925248,
+          "bytes": 31104
+        },
+        "kld": 0.039642,
+        "top": 91.127,
+        "ppl": 16.325135
+      },
+      "cd": {
+        "seconds": 4.875,
+        "full": {
+          "layers": 9,
+          "groups": 9,
+          "slots": 512,
+          "payload": 5308416,
+          "allocated": 5308416,
+          "bytes": 10368
+        },
+        "swa": {
+          "layers": 27,
+          "groups": 27,
+          "slots": 512,
+          "payload": 15925248,
+          "allocated": 15925248,
+          "bytes": 31104
+        },
+        "kld": 0.039947,
+        "top": 92.157,
+        "ppl": 16.542208
+      },
+      "mix": {
+        "seconds": 4.859,
+        "full": {
+          "layers": 9,
+          "groups": 9,
+          "slots": 512,
+          "payload": 5308416,
+          "allocated": 5308416,
+          "bytes": 10368
+        },
+        "swa": {
+          "layers": 27,
+          "groups": 27,
+          "slots": 512,
+          "payload": 15925248,
+          "allocated": 15925248,
+          "bytes": 31104
+        },
+        "kld": 0.038155,
+        "top": 91.716,
+        "ppl": 16.161422
+      },
+      "rot": {
+        "seconds": 4.797,
+        "full": {
+          "layers": 9,
+          "groups": 9,
+          "slots": 512,
+          "payload": 5308416,
+          "allocated": 5308416,
+          "bytes": 10368
+        },
+        "swa": {
+          "layers": 27,
+          "groups": 27,
+          "slots": 512,
+          "payload": 15925248,
+          "allocated": 15925248,
+          "bytes": 31104
+        },
+        "kld": 0.042694,
+        "top": 91.863,
+        "ppl": 16.421075
+      }
+    }
+  },
+  "vem": {
+    "winner": "rot",
+    "sha": "sha256:9edbbc8a75942db7c8d4e4833d0802297f75c2d4ea77c36d575b723b364bf5c1",
+    "options": {
+      "ls": {
+        "seconds": 4.625,
+        "full": {
+          "layers": 9,
+          "groups": 9,
+          "slots": 512,
+          "payload": 3997696,
+          "allocated": 3997696,
+          "bytes": 7808
+        },
+        "swa": {
+          "layers": 27,
+          "groups": 27,
+          "slots": 512,
+          "payload": 12386304,
+          "allocated": 12386304,
+          "bytes": 24192
+        },
+        "kld": 0.157679,
+        "top": 83.186,
+        "ppl": 16.862159
+      },
+      "cd": {
+        "seconds": 4.594,
+        "full": {
+          "layers": 9,
+          "groups": 9,
+          "slots": 512,
+          "payload": 3997696,
+          "allocated": 3997696,
+          "bytes": 7808
+        },
+        "swa": {
+          "layers": 27,
+          "groups": 27,
+          "slots": 512,
+          "payload": 12386304,
+          "allocated": 12386304,
+          "bytes": 24192
+        },
+        "kld": 0.155262,
+        "top": 83.431,
+        "ppl": 17.487423
+      },
+      "mix": {
+        "seconds": 4.562,
+        "full": {
+          "layers": 9,
+          "groups": 9,
+          "slots": 512,
+          "payload": 3997696,
+          "allocated": 3997696,
+          "bytes": 7808
+        },
+        "swa": {
+          "layers": 27,
+          "groups": 27,
+          "slots": 512,
+          "payload": 12386304,
+          "allocated": 12386304,
+          "bytes": 24192
+        },
+        "kld": 0.150645,
+        "top": 83.873,
+        "ppl": 17.167842
+      },
+      "rot": {
+        "seconds": 4.609,
+        "full": {
+          "layers": 9,
+          "groups": 9,
+          "slots": 512,
+          "payload": 3997696,
+          "allocated": 3997696,
+          "bytes": 7808
+        },
+        "swa": {
+          "layers": 27,
+          "groups": 27,
+          "slots": 512,
+          "payload": 12386304,
+          "allocated": 12386304,
+          "bytes": 24192
+        },
+        "kld": 0.142024,
+        "top": 83.971,
+        "ppl": 16.996519
+      }
+    }
+  }
+}

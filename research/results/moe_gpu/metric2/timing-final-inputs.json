@@ -1,0 +1,8 @@
+{
+  ".\\_ppl\\moe_guard_timing.py": "sha256:714ec4ac6c1589dc5f8a7b124c8b149434c59e891a35ef04c85f32e919c71655",
+  ".\\_ppl\\moe_gpu\\metric1\\vem-base.json": "sha256:bf39cab8251e5aebdb171c01215436f97e0aa2ca97e212c50fbd475935182508",
+  ".\\_ppl\\moe_gpu\\metric2\\vem-q.json": "sha256:d66b4dd752654f1d04de939ee3c44bd63e7b93a3c3cb4279485ac01c4c8111e2",
+  ".\\_ppl\\moe_gpu\\metric2\\vem-loose.json": "sha256:be3ab2c9626bbc13697122ac3150cfcc98e0eee33b32d9f6200652a6c88c825c",
+  ".\\_ppl\\moe_gpu\\metric2\\prefill.tsv": "sha256:95ac0c9227d1d98aa5c802b2ee65b6d1c7327d830ced1746a68942ae636def39",
+  ".\\_ppl\\moe_gpu\\metric2\\inputs.json": "sha256:be22753849c3f51ec57769315fbbf1b040a564fc05244a2101a58ebd5e30c635"
+}

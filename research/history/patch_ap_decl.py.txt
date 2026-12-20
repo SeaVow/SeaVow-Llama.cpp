@@ -1,0 +1,49 @@
+import io, sys
+
+NL = chr(10)
+B = r'.'
+
+def patch(path, pairs):
+    raw = io.open(path, 'rb').read().decode('utf-8')
+    src = raw.replace('\r\n', '\n')
+    for old, new in pairs:
+        if old not in src:
+            print('MISS in %s:\n%r' % (path.split(chr(92))[-1], old[:120])); sys.exit(1)
+        src = src.replace(old, new, 1)
+    io.open(path, 'wb').write(src.replace('\n', '\r\n').encode('utf-8'))
+    print('patched', path.split(chr(92))[-1])
+
+# ---------- 1) llama-kv-cache.h : class llama_kv_cache decls ----------
+patch(B + r'\src\llama-kv-cache.h', [(
+'''    int  ap_n_groups(int32_t il) const;
+    int  ap_group_heads(int32_t il, int g) const;
+    ggml_type ap_group_type_k(int32_t il, int g) const;
+    ggml_type ap_group_type_v(int32_t il, int g) const;''',
+'''    int  ap_n_groups(int32_t il) const;
+    int  ap_group_heads(int32_t il, int g) const;
+    ggml_type ap_group_type_k(int32_t il, int g) const;
+    ggml_type ap_group_type_v(int32_t il, int g) const;
+
+    // grouped-cache write/read paths used by the AP-*-Pro graph wiring
+    ggml_tensor * ap_set_rows_k(ggml_context * ctx, ggml_tensor * k_cur, ggml_tensor * k_idxs, int32_t il, int g) const;
+    ggml_tensor * ap_set_rows_v(ggml_context * ctx, ggml_tensor * v_cur, ggml_tensor * v_idxs, int32_t il, int g) const;
+    ggml_tensor * ap_group_k_view(ggml_context * ctx, int32_t il, int g, uint32_t n_kv, const slot_info & sinfo) const;
+    ggml_tensor * ap_group_v_view(ggml_context * ctx, int32_t il, int g, uint32_t n_kv, const slot_info & sinfo) const;''')])
+
+# ---------- 2) llama-kv-cache.h : context wrapper ----------
+patch(B + r'\src\llama-kv-cache.h', [(
+'''    ggml_type ap_group_type_v(int32_t il, int g) const { return kv->ap_group_type_v(il, g); }''',
+'''    ggml_type ap_group_type_v(int32_t il, int g) const { return kv->ap_group_type_v(il, g); }
+
+    ggml_tensor * ap_set_rows_k(ggml_context * ctx, ggml_tensor * k_cur, ggml_tensor * k_idxs, int32_t il, int g) const {
+        return kv->ap_set_rows_k(ctx, k_cur, k_idxs, il, g);
+    }
+    ggml_tensor * ap_set_rows_v(ggml_context * ctx, ggml_tensor * v_cur, ggml_tensor * v_idxs, int32_t il, int g) const {
+        return kv->ap_set_rows_v(ctx, v_cur, v_idxs, il, g);
+    }
+    ggml_tensor * ap_group_k_view(ggml_context * ctx, int32_t il, int g) const {
+        return kv->ap_group_k_view(ctx, il, g, kv->n_kv, sinfos[i_cur]);
+    }
+    ggml_tensor * ap_group_v_view(ggml_context * ctx, int32_t il, int g) const {
+        return kv->ap_group_v_view(ctx, il, g, kv->n_kv, sinfos[i_cur]);
+    }''')])

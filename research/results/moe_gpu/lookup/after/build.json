@@ -1,0 +1,7 @@
+{
+  ".\\ggml\\src\\ggml-cuda\\set-rows.cu": "sha256:0ea5b03cd0df647d166d83741169a721ebdfca3610cec269f9eff1c0fe31e78e",
+  ".\\_ppl\\moe_gpu\\lookup\\after\\inputs.json": "sha256:037ee20525d26607aa987870f53aa8442894659be968cb745d0658fe4dd56fb2",
+  ".\\build\\bin\\llama-perplexity.exe": "sha256:a9bb770cbc515fe0aa30decb1be3e230ca4f3707966a6cd3cfa9163525316bb3",
+  ".\\_ppl\\moe_gpu\\lookup\\after\\rat-q.json": "sha256:399b671ff520a3d09a9b8270a2f5d80409e132589ebba08e686e80192cd4ce57",
+  ".\\_ppl\\moe_gpu\\lookup\\after\\vem-loose.json": "sha256:be3ab2c9626bbc13697122ac3150cfcc98e0eee33b32d9f6200652a6c88c825c"
+}

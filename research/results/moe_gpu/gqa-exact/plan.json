@@ -1,0 +1,15 @@
+{
+  ".\\_ppl\\moe_gqa.py": "sha256:62c59591778646f9ecdcbf8e91943904da2da32e874daeb7c70e598e6a05c30f",
+  ".\\_ppl\\moe_gqa_check.cpp": "sha256:5a3307d26a293ce0de3c870bdbf20681cfd83ff3647fe0990d309e1613262f6a",
+  ".\\build\\bin\\moe_gqa_check.exe": "sha256:dbff313e5babdcac6d044da3e088bf5d499f97b95ebf00b569630c19eaa7e5a5",
+  ".\\ggml\\src\\ggml-cuda\\fattn.cu": "sha256:e67b825f08182ecf8236a4d02c214e3f1954878aec3e606340941fe975a978da",
+  ".\\ggml\\src\\ggml-cuda\\fattn-hrs-gqa.cuh": "sha256:d3e1765c80ff1c4b7c6dafa64131278395419693985ca14289b74a0d2e0c1d2f",
+  ".\\build\\bin\\ggml-cuda.dll": "sha256:44850d9cb651ee3eab3a8921e0adacf8bdaa464d3dda1411c0a93538f21b5965",
+  "SeaVowLLama-b16dccc-warp4-win64-sm120a-preview\\ggml-cuda.dll": "sha256:bf6dcf1a9ac40f03352bbeee3a96e2c399046b0a7de142e9860d946f49384605",
+  ".\\build\\bin\\llama-server.exe": "sha256:06cc01acf6afec457ed8b98050f68a4b4f7e3045132054149406fc851c219431",
+  ".\\build\\bin\\llama-server-impl.dll": "sha256:350e7b4d406345802d5604dfc8ea7043d09ca287f12dcdf54d26ebf144385212",
+  ".\\_ppl\\moe_gpu\\preview\\ctx32768\\long.csv": "sha256:764df8d7d78f67467dd73642006c278ea536dd49e9719d793d5195f0475c7390",
+  "SeaVowLLama-b16dccc-warp4-win64-sm120a-preview\\profiles\\minicpm5-ori.json": "sha256:69b6f4e884863efb159e541ebadb9445c89c31f57b5efd3865752375f6cc7034",
+  "SeaVowLLama-b16dccc-warp4-win64-sm120a-preview\\profiles\\minicpm5-rat.json": "sha256:3a02e20027264a08ac254dc8135d9e87a504033b92ecb6ccad26160ceea06745",
+  "SeaVowLLama-b16dccc-warp4-win64-sm120a-preview\\profiles\\minicpm5-vem.json": "sha256:be3ab2c9626bbc13697122ac3150cfcc98e0eee33b32d9f6200652a6c88c825c"
+}

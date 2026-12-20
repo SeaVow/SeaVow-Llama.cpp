@@ -1,0 +1,74 @@
+{
+  "tile128-128": {
+    "ppl": 10.482093,
+    "kld": 0.0,
+    "top": 100.0,
+    "width_warps": [
+      [
+        32,
+        1
+      ]
+    ],
+    "records": 636
+  },
+  "adaptive-128": {
+    "ppl": 10.482093,
+    "kld": 0.0,
+    "top": 100.0,
+    "width_warps": [
+      [
+        32,
+        4
+      ]
+    ],
+    "records": 636
+  },
+  "tile128-256": {
+    "ppl": 10.48513,
+    "kld": -1e-06,
+    "top": 100.0,
+    "width_warps": [
+      [
+        32,
+        1
+      ]
+    ],
+    "records": 318
+  },
+  "adaptive-256": {
+    "ppl": 10.48513,
+    "kld": -1e-06,
+    "top": 100.0,
+    "width_warps": [
+      [
+        32,
+        4
+      ]
+    ],
+    "records": 318
+  },
+  "tile128-512": {
+    "ppl": 10.401384,
+    "kld": -0.0,
+    "top": 100.0,
+    "width_warps": [
+      [
+        64,
+        1
+      ]
+    ],
+    "records": 156
+  },
+  "adaptive-512": {
+    "ppl": 10.401384,
+    "kld": -0.0,
+    "top": 100.0,
+    "width_warps": [
+      [
+        64,
+        8
+      ]
+    ],
+    "records": 156
+  }
+}

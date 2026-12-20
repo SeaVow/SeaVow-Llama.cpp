@@ -1,0 +1,353 @@
+{
+  "schema": "hrs_profile_v2",
+  "architecture": "minicpm5_moe",
+  "model_hash": "sha256:fbc6609fc2026ec96285492621eb1a24185ea42d3cc7d75b4525922072ced16e",
+  "preset": "ap_rat_pro",
+  "encoder": "cuda_ls_v1",
+  "layers": {
+    "0": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "1": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "2": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "3": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "4": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "5": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "6": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "7": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "8": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "9": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "10": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "11": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "12": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "13": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "14": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "15": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "16": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "17": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "18": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "19": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "20": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "21": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "22": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "23": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "24": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "25": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "26": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "27": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    }
+  },
+  "budget": {
+    "b_eff_max": 4.5,
+    "b_per_token_max": 8064
+  },
+  "audit": {
+    "b_per_token_predicted": 8032,
+    "b_eff_predicted": 4.482142857142857
+  }
+}

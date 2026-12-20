@@ -1,0 +1,61 @@
+import io, sys
+
+NL = chr(10)
+B = r'.'
+p = B + r'\src\llama-kv-cache.cpp'
+raw = io.open(p, 'rb').read().decode('utf-8')
+src = raw.replace('\r\n', '\n')
+
+anchor = '''ggml_tensor * llama_kv_cache::get_v(ggml_context * ctx, int32_t il, uint32_t n_kv, const slot_info & sinfo) const {'''
+assert anchor in src, 'anchor'
+
+impl = '''// [TAG_HERRSCHER_KV] AP-*-Pro grouped caches
+
+ggml_tensor * llama_kv_cache::ap_set_rows_k(ggml_context * ctx, ggml_tensor * k_cur, ggml_tensor * k_idxs, int32_t il, int g) const {
+    const int32_t ikv = map_layer_ids.at(il);
+    ggml_tensor * k = layers[ikv].k_group[g];
+    return ggml_set_rows(ctx, k, k_cur, k_idxs);
+}
+
+ggml_tensor * llama_kv_cache::ap_set_rows_v(ggml_context * ctx, ggml_tensor * v_cur, ggml_tensor * v_idxs, int32_t il, int g) const {
+    const int32_t ikv = map_layer_ids.at(il);
+    ggml_tensor * v = layers[ikv].v_group[g];
+    return ggml_set_rows(ctx, v, v_cur, v_idxs);
+}
+
+ggml_tensor * llama_kv_cache::ap_group_k_view(ggml_context * ctx, int32_t il, int g, uint32_t n_kv, const slot_info & sinfo) const {
+    const int32_t ikv = map_layer_ids.at(il);
+    ggml_tensor * k = layers[ikv].k_group[g];
+
+    const int64_t hd   = hparams.n_embd_head_k(il);
+    const int64_t hg   = k->ne[0] / hd;
+    const uint64_t kv_size = get_size();
+    const uint32_t ns = sinfo.s1 - sinfo.s0 + 1;
+
+    return ggml_view_4d(ctx, k, hd, hg, n_kv, ns,
+            ggml_row_size(k->type, hd),
+            ggml_row_size(k->type, k->ne[0]),
+            ggml_row_size(k->type, k->ne[0]*kv_size),
+            ggml_row_size(k->type, k->ne[0]*kv_size)*sinfo.s0);
+}
+
+ggml_tensor * llama_kv_cache::ap_group_v_view(ggml_context * ctx, int32_t il, int g, uint32_t n_kv, const slot_info & sinfo) const {
+    const int32_t ikv = map_layer_ids.at(il);
+    ggml_tensor * v = layers[ikv].v_group[g];
+
+    const int64_t hd   = hparams.n_embd_head_v(il);
+    const int64_t hg   = v->ne[0] / hd;
+    const uint64_t kv_size = get_size();
+    const uint32_t ns = sinfo.s1 - sinfo.s0 + 1;
+
+    return ggml_view_4d(ctx, v, hd, hg, n_kv, ns,
+            ggml_row_size(v->type, hd),
+            ggml_row_size(v->type, v->ne[0]),
+            ggml_row_size(v->type, v->ne[0]*kv_size),
+            ggml_row_size(v->type, v->ne[0]*kv_size)*sinfo.s0);
+}
+
+''' + anchor
+src = src.replace(anchor, impl, 1)
+io.open(p, 'wb').write(src.replace('\n', '\r\n').encode('utf-8'))
+print('impl: AP grouped set_rows + views')

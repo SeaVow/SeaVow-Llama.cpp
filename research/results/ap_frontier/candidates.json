@@ -1,0 +1,29 @@
+{
+  "ori": {
+    "role": "control",
+    "profile": "ap_ori_pro.json",
+    "sha": "sha256:a9b5aaeec128e9db0299adbd028ab74658bb2abd40962a7b2b2ed1dfa776cb0f",
+    "ppl": 20.803319000000002,
+    "kld": 0.0059039999999999995,
+    "full_bpw": 6.5,
+    "total_bpw": 6.5
+  },
+  "rat": {
+    "role": "fixed",
+    "profile": "ap_rat_pro.json",
+    "sha": "sha256:92f718446123bfb8f77136a9f1dd301de060c960b6331d1b8ca14241fc2e95dc",
+    "ppl": 20.508986666666665,
+    "kld": 0.038639,
+    "full_bpw": 4.5,
+    "total_bpw": 4.5
+  },
+  "vem": {
+    "role": "control",
+    "profile": "ap_vem_pro.json",
+    "sha": "sha256:ec62242eaa716588fa3d65c477c8fad280aa8eb33cc539fa1a23bc1abf21a3c1",
+    "ppl": 21.820682666666666,
+    "kld": 0.15474366666666667,
+    "full_bpw": 3.388888888888889,
+    "total_bpw": 3.4722222222222223
+  }
+}

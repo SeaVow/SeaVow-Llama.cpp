@@ -1,0 +1,4 @@
+rat-old AP_AUDIT cache=full layers=28 groups=28 slots=512 payload=4112384 allocated=4126592 encoder=cuda_ls_v1 query_pct=25 gate_pct=0 key_mse_slack_pct=-1
+rat-q35 AP_AUDIT cache=full layers=28 groups=28 slots=512 payload=4112384 allocated=4126592 encoder=cuda_ls_v1 query_pct=35 gate_pct=0 key_mse_slack_pct=-1
+rat-q35 AP_AUDIT cache=full layers=28 groups=28 slots=512 payload=4112384 allocated=4126592 encoder=cuda_ls_v1 query_pct=35 gate_pct=0 key_mse_slack_pct=-1
+rat-old AP_AUDIT cache=full layers=28 groups=28 slots=512 payload=4112384 allocated=4126592 encoder=cuda_ls_v1 query_pct=25 gate_pct=0 key_mse_slack_pct=-1

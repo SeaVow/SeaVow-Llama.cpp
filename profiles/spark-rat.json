@@ -1,0 +1,175 @@
+{
+  "schema": "hrs_profile_v2",
+  "preset": "ap_rat_pro",
+  "model_hash": "sha256:15bbbebeada06c5d41cc1768f7fb28b6b23eb4aa513bb31410d1ff7c51274581",
+  "calib_hash": "sha256:1ce35aaeaf33475f71dd045ff7ca3124eb360dafb04373db468acaf0d3d59607",
+  "pool": {
+    "k": [
+      "ina",
+      "rat",
+      "ver",
+      "ori"
+    ],
+    "v": [
+      "ina",
+      "rat",
+      "ver",
+      "ori"
+    ]
+  },
+  "budget": {
+    "b_eff_max": 4.5,
+    "b_per_token_max": 10368
+  },
+  "locks": {
+    "k_ge_v": true,
+    "k_floor": "ina",
+    "v_floor": "ina",
+    "banned": [
+      "bll",
+      "vem_as_k",
+      "fin"
+    ],
+    "span_max": 2
+  },
+  "granularity": {
+    "k": "layer",
+    "v": "layer"
+  },
+  "layers": {
+    "3": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "7": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "11": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "15": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "19": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "23": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "27": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "31": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    },
+    "35": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "type": "rat"
+        }
+      ],
+      "v_type": "rat"
+    }
+  },
+  "swa_type": "rat",
+  "audit": {
+    "b_per_token_predicted": 10368,
+    "b_eff_predicted": 4.5,
+    "proxy_score": 67.5,
+    "groups": 9
+  },
+  "encoder": "cuda_ls_v1"
+}

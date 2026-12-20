@@ -1,0 +1,367 @@
+{
+  "schema": "hrs_profile_v2",
+  "architecture": "minicpm5_moe",
+  "model_hash": "sha256:fbc6609fc2026ec96285492621eb1a24185ea42d3cc7d75b4525922072ced16e",
+  "preset": "ap_vem_pro",
+  "encoder": "cuda_cd_v2",
+  "layers": {
+    "0": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "1": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "2": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "3": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "4": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "vem",
+      "v_reviewed": true,
+      "v_delta_kld": 0.002723000000000003
+    },
+    "5": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "6": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "vem",
+      "v_reviewed": true,
+      "v_delta_kld": -0.014916000000000013
+    },
+    "7": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "8": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "vem",
+      "v_reviewed": true,
+      "v_delta_kld": 0.014634999999999981
+    },
+    "9": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "10": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "vem",
+      "v_reviewed": true,
+      "v_delta_kld": 0.006996000000000002
+    },
+    "11": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "12": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "13": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "14": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "15": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "16": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "17": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "18": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "19": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "vem",
+      "v_reviewed": true,
+      "v_delta_kld": 0.003833000000000003
+    },
+    "20": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "21": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "vem",
+      "v_reviewed": true,
+      "v_delta_kld": 0.018636999999999987
+    },
+    "22": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "23": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "vem",
+      "v_reviewed": true,
+      "v_delta_kld": 0.012171999999999988
+    },
+    "24": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "25": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "26": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    },
+    "27": {
+      "k_groups": [
+        {
+          "heads": [
+            0,
+            1
+          ],
+          "type": "ina"
+        }
+      ],
+      "v_type": "ina"
+    }
+  },
+  "budget": {
+    "b_eff_max": 3.388888888888889,
+    "b_per_token_max": 6072
+  },
+  "audit": {
+    "b_per_token_predicted": 6048,
+    "b_eff_predicted": 3.375
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "source": "sha256:f1f3b16e6af82148bc2ab2057e63075244a515b05dbcb8e80697055b65863dbf",
+  "plan": "sha256:d0c459c8eb682f933850eb60465b8dad9f313190fd88451b3851ac24c24c6491",
+  "text": "corpus06",
+  "nsys": "nsys.exe",
+  "suffix": 256
+}

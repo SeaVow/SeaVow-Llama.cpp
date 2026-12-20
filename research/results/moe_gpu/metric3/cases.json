@@ -1,0 +1,110 @@
+[
+  {
+    "text": "corpus04",
+    "depth": 10,
+    "swap": false,
+    "key": "53835"
+  },
+  {
+    "text": "corpus04",
+    "depth": 10,
+    "swap": true,
+    "key": "53835"
+  },
+  {
+    "text": "corpus04",
+    "depth": 50,
+    "swap": false,
+    "key": "53835"
+  },
+  {
+    "text": "corpus04",
+    "depth": 50,
+    "swap": true,
+    "key": "53835"
+  },
+  {
+    "text": "corpus04",
+    "depth": 90,
+    "swap": false,
+    "key": "53835"
+  },
+  {
+    "text": "corpus04",
+    "depth": 90,
+    "swap": true,
+    "key": "53835"
+  },
+  {
+    "text": "corpus05",
+    "depth": 10,
+    "swap": false,
+    "key": "33404"
+  },
+  {
+    "text": "corpus05",
+    "depth": 10,
+    "swap": true,
+    "key": "33404"
+  },
+  {
+    "text": "corpus05",
+    "depth": 50,
+    "swap": false,
+    "key": "33404"
+  },
+  {
+    "text": "corpus05",
+    "depth": 50,
+    "swap": true,
+    "key": "33404"
+  },
+  {
+    "text": "corpus05",
+    "depth": 90,
+    "swap": false,
+    "key": "33404"
+  },
+  {
+    "text": "corpus05",
+    "depth": 90,
+    "swap": true,
+    "key": "33404"
+  },
+  {
+    "text": "corpus06",
+    "depth": 10,
+    "swap": false,
+    "key": "96874"
+  },
+  {
+    "text": "corpus06",
+    "depth": 10,
+    "swap": true,
+    "key": "96874"
+  },
+  {
+    "text": "corpus06",
+    "depth": 50,
+    "swap": false,
+    "key": "96874"
+  },
+  {
+    "text": "corpus06",
+    "depth": 50,
+    "swap": true,
+    "key": "96874"
+  },
+  {
+    "text": "corpus06",
+    "depth": 90,
+    "swap": false,
+    "key": "96874"
+  },
+  {
+    "text": "corpus06",
+    "depth": 90,
+    "swap": true,
+    "key": "96874"
+  }
+]

@@ -1,0 +1,70 @@
+{
+  "label": "rat-1",
+  "positions": 256,
+  "score": "sha256:c1dc1077ff935878924480f7a08ac36e17bd5417ab2936ae958b992db6bf1379",
+  "expected": "sha256:33df5cfb153606f1bca014e486e6912deb82a492d413342ac11d15bdf9253715",
+  "median": {
+    "active_us": 26008.2105,
+    "ap_set_rows_ls": 227.012,
+    "chain_pct": 70.10476073807419,
+    "chain_us": 18233.0575,
+    "flash_attn_combine": 18134.8445,
+    "fwht_cuda": 17557.9885,
+    "gqa_calls": 28.0,
+    "hrs_gqa_decode": 18099.370499999997,
+    "mul_mat": 7013.8495,
+    "other": 803.3675000000001,
+    "overlap_us": 35559.5835,
+    "sum_us": 61830.9265
+  },
+  "top_mean_us": [
+    [
+      "void flash_attn_combine_results<(int)128>(const float *, const float2 *, float *, int)",
+      18213.35851171875
+    ],
+    [
+      "void fwht_cuda<(int)128, float>(const T2 *, float *, long long, float)",
+      17634.48390625
+    ],
+    [
+      "void hrs_gqa_decode<(int)4, (int)4, (int)2>(const float *, const char *, const char *, const __half *, float *, float2 *, float, int, int, int, int, int, int)",
+      17429.58835546875
+    ],
+    [
+      "void mul_mat_vec_q<(ggml_type)22, (int)1, (bool)0, (bool)1, (bool)0>(const void *, const void *, const int *, ggml_cuda_mm_fusion_args_device, void *, ggml_type, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, unsigned int)",
+      1970.62825
+    ],
+    [
+      "void mul_mat_vec_q<(ggml_type)18, (int)1, (bool)0, (bool)0, (bool)0>(const void *, const void *, const int *, ggml_cuda_mm_fusion_args_device, void *, ggml_type, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, unsigned int)",
+      1012.57454296875
+    ],
+    [
+      "void hrs_gqa_decode<(int)4, (int)3, (int)2>(const float *, const char *, const char *, const __half *, float *, float2 *, float, int, int, int, int, int, int)",
+      818.75537109375
+    ],
+    [
+      "void mul_mat_vec_q<(ggml_type)8, (int)1, (bool)0, (bool)0, (bool)0>(const void *, const void *, const int *, ggml_cuda_mm_fusion_args_device, void *, ggml_type, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, unsigned int)",
+      723.8826171875
+    ],
+    [
+      "void mul_mat_vec_q<(ggml_type)14, (int)1, (bool)0, (bool)1, (bool)0>(const void *, const void *, const int *, ggml_cuda_mm_fusion_args_device, void *, ggml_type, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, unsigned int)",
+      592.70290625
+    ],
+    [
+      "void mul_mat_vec_q<(ggml_type)14, (int)1, (bool)1, (bool)0, (bool)0>(const void *, const void *, const int *, ggml_cuda_mm_fusion_args_device, void *, ggml_type, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, unsigned int)",
+      569.2038828125
+    ],
+    [
+      "void mul_mat_vec_q<(ggml_type)18, (int)1, (bool)1, (bool)0, (bool)0>(const void *, const void *, const int *, ggml_cuda_mm_fusion_args_device, void *, ggml_type, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, unsigned int)",
+      566.1818203125
+    ],
+    [
+      "void mul_mat_vec_q<(ggml_type)12, (int)1, (bool)0, (bool)1, (bool)0>(const void *, const void *, const int *, ggml_cuda_mm_fusion_args_device, void *, ggml_type, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, unsigned int)",
+      557.08461328125
+    ],
+    [
+      "void mul_mat_vec_q<(ggml_type)16, (int)1, (bool)0, (bool)1, (bool)0>(const void *, const void *, const int *, ggml_cuda_mm_fusion_args_device, void *, ggml_type, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, unsigned int)",
+      450.66721484375
+    ]
+  ]
+}
